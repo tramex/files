@@ -8,7 +8,16 @@
   {
     "name":"TP2",
     "list": [
-        "https://raw.githubusercontent.com/tramex/tramex/main/tramex-tools/tests/gnb-test.log"
+        "https://raw.githubusercontent.com/tramex/tramex/main/tramex-tools/tests/gnb-test-1.log"
+      ]
+  },
+  {
+    "name":"Merge",
+    "list": [
+        "https://raw.githubusercontent.com/tramex/tramex/main/tramex-tools/tests/full/eu.log",
+        "https://raw.githubusercontent.com/tramex/tramex/main/tramex-tools/tests/full/gnb.log",
+        "https://raw.githubusercontent.com/tramex/tramex/main/tramex-tools/tests/full/mme.log",
+        "https://raw.githubusercontent.com/tramex/tramex/main/tramex-tools/tests/full/combined.log"
       ]
   }
 ]
